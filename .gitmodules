@@ -1,0 +1,3 @@
+[submodule "ucloud"]
+	path = ucloud
+	url = https://github.com/sdu-escience/ucloud.git
